@@ -1,0 +1,15 @@
+Chocolate Cake Recipe
+
+Ingredients:
+- Flour
+- Sugar
+- Cocoa powder
+- Eggs
+- Milk
+
+Instructions:
+1. Mix all ingredients.
+2. Bake at 180°C for 30 minutes.
+3. Let it cool.
+
+Serve and enjoy.
